@@ -8,7 +8,7 @@
             Padding="30,0"
             Spacing="25">
             <Image
-                Source="poza"
+                Source="poza.png"
                 HeightRequest="185"
                 Aspect="AspectFit"
                 SemanticProperties.Description="poza personala" />
