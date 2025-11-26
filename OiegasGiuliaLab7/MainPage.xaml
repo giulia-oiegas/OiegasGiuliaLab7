@@ -17,14 +17,14 @@
                 Text="Salutare, sunt Giulia!"
                 Style="{StaticResource Headline}"
                 SemanticProperties.HeadingLevel="Level1" />
-                
 
-                <Label
+
+            <Label
                 Text="Am 21 de ani si sunt studenta in cadrul FSEGA." 
                 Style="{StaticResource SubHeadline}"
                 SemanticProperties.HeadingLevel="Level2"
-                SemanticProperties.Description="Welcome to dot net Multi platform App U I" />               
-
+                SemanticProperties.Description="Welcome to dot net Multi platform App U I" />
+            
             <Button
                 x:Name="CounterBtn"
                 Text="Click me" 
